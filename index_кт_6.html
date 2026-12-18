@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Whitesquare</title>
+<style>
+  body { font-family: Arial; color: #666; width: 800px; margin: auto; }
+  .row { display: grid; gap: 20px; margin-bottom: 20px; }
+  .c2 { grid-template-columns: 1fr 1fr; }
+  .c3 { grid-template-columns: 1fr 1fr 1fr; }
+  .c4 { grid-template-columns: repeat(4, 1fr); }
+  .c8 { grid-template-columns: repeat(8, 1fr); text-align: center; }
+  .c8 a { padding: 10px; color: #999; text-decoration: none; }
+  .c8 a.on { background: #22c0e8; color: white; }
+  .top { grid-template-columns: 1fr auto; }
+  .hero { background: #ddd; height: 200px; padding: 20px; }
+  .box { background: #ddd; height: 100px; }
+  footer { background: #888; color: white; padding: 20px; }
+</style>
+</head>
+<body>
+
+<div class="row top">
+  <h2>whitesquare</h2>
+  <div><input placeholder="Search"> <button>GO</button></div>
+</div>
+
+<div class="row c8">
+  <a class="on" href="#">HOME</a><a href="#">ABOUT US</a><a href="#">SERVICES</a><a href="#">PARTNERS</a>
+  <a href="#">CUSTOMERS</a><a href="#">PROJECTS</a><a href="#">CAREERS</a><a href="#">CONTACT</a>
+</div>
+
+<div class="hero">
+  <h1>FUSCE VITAE NIBH QUIS DIAM FERMENTUM</h1>
+  <p>Etiam adipiscing ultricies commodo.</p>
+</div>
+
+<div class="row c4">
+  <b>1 LOREM IPSUM</b><b>2 ULTRICIES</b><b>3 ALIQUAM</b><b>4 NULLAM</b>
+</div>
+
+<div class="row c2">
+  <div>
+    <h3>ABOUT WHITESQUARE</h3>
+    <div class="box"></div>
+    <p>In ultricies pellentesque massa a porta. Aliquam ipsum enim.</p>
+  </div>
+  <div>
+    <h3>A WORD FROM OUR CEO</h3>
+    <div class="box"></div>
+    <p>"In ultricies pellentesque massa a porta." Yane Naumoski, CEO</p>
+  </div>
+</div>
+
+<div class="row c3">
+  <div><h3>SERVICES</h3><p>In ultricies pellentesque massa a porta. Aliquam ipsum enim.</p></div>
+  <div><h3>OUR TEAMS</h3><p>LOREM IPSUM<br>LOREM IPSUM<br>LOREM IPSUM</p></div>
+  <div><h3>27/7/365 SUPPORT</h3><p>In ultricies pellentesque massa a porta. Aliquam ipsum enim.</p></div>
+</div>
+
+<h3>OUR CLIENTS</h3>
+<div class="row c4">
+  <div class="box"></div><div class="box"></div><div class="box"></div><div class="box"></div>
+</div>
+
+<footer class="row c4">
+  <div><b>TWITTER FEED</b><p>In ultricies pellentesque.</p></div>
+  <div><b>SITEMAP</b><p>Home<br>About<br>Services</p></div>
+  <div><b>SOCIAL NETWORKS</b><p>Twitter<br>Facebook</p></div>
+  <div>whitesquare<p>Copyright © 2012</p></div>
+</footer>
+
+</body>
+</html>
